@@ -1,0 +1,20 @@
+{
+  "name": "pexpect",
+  "package": "pexpect",
+  "version": "1.0.0",
+  "title": "مكتبة pexpect — التحكم في البرامج التفاعلية للغة APL",
+  "description": "التحكم في البرامج التفاعلية. كلمات عربية للغة APL تلف حزمة pexpect.",
+  "entry": "pexpect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pexpect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pexpect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pexpect"
+}
